@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --deep-charcoal: #111827;
+    --slate-gray: #64748b;
+    --amber-gold: #F59E0B;
+    --off-white: #FAFAFA;
+  }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    color: var(--deep-charcoal);
+    background-color: var(--off-white);
+  }
+}
+
+/* Utilities */
+.grid-pattern {
+  background-image: radial-gradient(#d1d5db 0.8px, transparent 0.8px);
+  background-size: 24px 24px;
+  opacity: 0.4;
+}
+
+.custom-shadow {
+  box-shadow: 0 20px 50px rgba(245, 158, 11, 0.15);
+}
+
+.amber-shadow {
+  box-shadow: 0 20px 50px rgba(245, 158, 11, 0.3);
+}
+
+/* Components */
+@layer components {
+  .skill-pill-primary {
+    @apply px-5 py-2.5 rounded-full border-2
+      border-[#F59E0B]
+      bg-[#F59E0B]/5
+      text-[#111827]
+      font-bold text-sm
+      shadow-[0_4px_12px_rgba(245,158,11,0.15)]
+      flex items-center gap-2;
+  }
+
+  .skill-pill-secondary {
+    @apply px-4 py-2 rounded-full border
+      border-[#F59E0B]/30
+      bg-[#F59E0B]/5
+      text-[#64748b]
+      font-semibold text-xs
+      flex items-center gap-2;
+  }
+}
+
+#project-modal:target {
+  display: flex;
+}
+
+.material-symbols-outlined {
+  font-variation-settings:
+    'FILL' 0,
+    'wght' 400,
+    'GRAD' 0,
+    'opsz' 24;
+}
