@@ -13,7 +13,7 @@ const Experience = () => {
           </div>
           <div className="grid lg:grid-cols-12 gap-20">
             <div className="lg:col-span-8">
-              <div className="relative space-y-16">
+              <div className="relative space-y-10">
                 <div className="absolute left-[23px] top-4 bottom-0 w-0.5 bg-slate-200 dark:bg-white/10"></div>
                 {experience.map((item, index) => (
                   <div key={index} className="relative pl-16 sm:pl-20 group">

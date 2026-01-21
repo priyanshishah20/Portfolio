@@ -3,7 +3,7 @@ import React from 'react'
 const Skills = () => {
   return (
     <>
-      <section className="w-full py-20 bg-white dark:bg-charcoal relative overflow-hidden" id="skills">
+      <section className="w-full py-20 bg-white dark:bg-charcoal relative overflow-hidden dark:border-t dark:border-white/10 " id="skills">
         <div className="max-w-360 mx-auto px-6 lg:px-24 relative z-10">
           <div className="flex flex-col md:flex-row md:items-end justify-between mb-20 gap-8">
             <div>

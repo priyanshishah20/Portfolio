@@ -10,7 +10,7 @@ import Footer from './Footer'
 const Body = () => {
   return (
     <>
-    <div className="fixed inset-0 grid-pattern pointer-events-none z-0"></div>
+    {/* <div className="fixed inset-0 grid-pattern pointer-events-none z-0"></div> */}
     <Header />
     <div className='relative z-10 w-full'>
       <Hero />
