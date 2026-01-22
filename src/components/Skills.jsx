@@ -27,9 +27,9 @@ const Skills = () => {
                 <h3 className="text-xl font-bold dark:text-white">Development</h3>
               </div>
               <div className="flex flex-wrap gap-3">
-                <div className="skill-pill-primary"><span
+                <div className="skill-pill-primary dark:text-primary dark:bg-primary/10 dark:border-primary/30 dark:border dark:shadow-none "><span
                   className="material-symbols-outlined text-sm">verified</span> React</div>
-                <div className="skill-pill-primary"><span
+                <div className="skill-pill-primary dark:text-primary dark:bg-primary/10 dark:border-primary/30 dark:border dark:shadow-none"><span
                   className="material-symbols-outlined text-sm">verified</span> JavaScript</div>
                 <div className="skill-pill-secondary dark:border-white/10 dark:text-[#94a3b8] dark:bg-white/5">jQuery</div>
                 <div className="skill-pill-secondary dark:border-white/10 dark:text-[#94a3b8] dark:bg-white/5">HTML5</div>
@@ -49,9 +49,9 @@ const Skills = () => {
                 <h3 className="text-xl font-bold dark:text-white">Design &amp; UI</h3>
               </div>
               <div className="flex flex-wrap gap-3">
-                <div className="skill-pill-primary"><span
+                <div className="skill-pill-primary dark:text-primary dark:bg-primary/10 dark:border-primary/30 dark:border dark:shadow-none"><span
                   className="material-symbols-outlined text-sm">verified</span> Figma</div>
-                <div className="skill-pill-primary"><span
+                <div className="skill-pill-primary dark:text-primary dark:bg-primary/10 dark:border-primary/30 dark:border dark:shadow-none"><span
                   className="material-symbols-outlined text-sm">verified</span> Tailwind CSS</div>
                 <div className="skill-pill-secondary dark:border-white/10 dark:text-[#94a3b8] dark:bg-white/5">Photoshop</div>
                 <div className="skill-pill-secondary dark:border-white/10 dark:text-[#94a3b8] dark:bg-white/5">Prototyping</div>
@@ -68,10 +68,10 @@ const Skills = () => {
                 <h3 className="text-xl font-bold dark:text-white">Tools &amp; Workflow</h3>
               </div>
               <div className="flex flex-wrap gap-3">
-                <div className="skill-pill-primary"><span
-                  className="material-symbols-outlined text-sm">verified</span> Git / GitHub</div>
-                <div className="skill-pill-primary dark:text-primary dark:bg-primary/10 dark:border-primary/30 dark:border dark:shadow-none"><span
-                  className="material-symbols-outlined text-sm">verified</span> Cursor</div>
+                <div className="skill-pill-primary dark:text-primary dark:bg-primary/10 dark:border-primary/30 dark:border dark:shadow-none">
+                  <span className="material-symbols-outlined text-sm">verified</span> Git / GitHub</div>
+                <div className="skill-pill-primary dark:text-primary dark:bg-primary/10 dark:border-primary/30 dark:border dark:shadow-none">
+                <span className="material-symbols-outlined text-sm">verified</span> Cursor</div>
                 <div className="skill-pill-secondary dark:border-white/10 dark:text-[#94a3b8] dark:bg-white/5">VS Code</div>
                 <div className="skill-pill-secondary dark:border-white/10 dark:text-[#94a3b8] dark:bg-white/5">Visual Studio</div>
                 <div className="skill-pill-secondary dark:border-white/10 dark:text-[#94a3b8] dark:bg-white/5">Stitch</div>

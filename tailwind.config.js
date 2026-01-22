@@ -11,7 +11,7 @@ export default {
         primary: "#F59E0B",
         // charcoal: "#111827",
         charcoal: "#121212",
-        "slate-custom": "#64748b",
+        "slate-custom": "#94a3b8",
         "bg-light": "#FAFAFA",
         "card-bg": "#1E1E1E",
       },

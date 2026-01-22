@@ -3,13 +3,22 @@ import React, { useEffect, useState } from 'react'
 const DarkModeToggle = () => {
     const [isDark, setIsDark] = useState(false);
     useEffect(() => {
-        if (isDark) {
-            document.documentElement.classList.add('dark');
+        const savedTheme = localStorage.getItem("theme");
+        if (savedTheme === "dark") {
+            setIsDark(true);
         }
-        else {
-            document.documentElement.classList.remove('dark');
+    }, []);
+
+    useEffect(() => {
+        if (isDark) {
+            document.documentElement.classList.add("dark");
+            localStorage.setItem("theme", "dark");
+        } else {
+            document.documentElement.classList.remove("dark");
+            localStorage.setItem("theme", "light");
         }
     }, [isDark]);
+
 
     return (
         <>

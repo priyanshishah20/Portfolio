@@ -1,4 +1,5 @@
 import React from 'react'
+import projects from '../data/projects'
 
 const Projects = () => {
   return (
@@ -18,126 +19,57 @@ const Projects = () => {
             </p>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <div
-              className="group bg-white dark:bg-charcoal border border-slate-100 dark:border-white/10 dark:hover:border-primary/30 rounded-sm overflow-hidden hover:border-primary/20 transition-all hover:shadow-2xl hover:-translate-y-2 flex flex-col h-full">
-              <div className="relative aspect-video overflow-hidden">
-                <img alt="Gold Standard Fintech"
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVFAzYVVwdxdZcIpykgqBQL3HfFfUv-wRbXVR8zv483X-mQ1CLeYyupYz8LKPV576n1f67p-tYpcHEn-XKJAorf2xXmWw5HWOhrhyptTN7mbzmB_DEnmDyvyPiBIvhZASY0ga2eRMBygjJuHEQoZQHUzqZCh7I0aE4dPP1Bce4udHBCTtSdyLqadrAFVOdlFQqIyluXA6a3IZ_FqlgB59ofNNF---z3SN2n2PI6RtWggWkalwUjJXIWPNcsGKDUnOL6Pf_q2kMvU0" />
-                <div
-                  className="absolute inset-0 bg-charcoal/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-                  <span className="text-white text-[10px] font-bold uppercase tracking-widest">Hover for
-                    details</span>
-                </div>
-              </div>
-              <div className="p-8 grow flex flex-col">
-                <div className="flex justify-between items-center mb-4">
-                  <h3 className="text-xl font-black group-hover:text-primary transition-colors">Gold
-                    Standard Fintech</h3>
-                  <div className="flex gap-2">
-                    <span className="material-symbols-outlined text-slate-300 text-lg">code</span>
-                    <span className="material-symbols-outlined text-slate-300 text-lg">database</span>
+            {projects.map((project, index) => (
+              <div key={project.id}
+                className="group bg-white dark:bg-charcoal border border-slate-100 dark:border-white/10 dark:hover:border-primary/30 rounded-sm overflow-hidden hover:border-primary/20 transition-all hover:shadow-2xl hover:-translate-y-2 flex flex-col h-full">
+                <div className="relative aspect-video overflow-hidden">
+                  <img alt="Gold Standard Fintech"
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVFAzYVVwdxdZcIpykgqBQL3HfFfUv-wRbXVR8zv483X-mQ1CLeYyupYz8LKPV576n1f67p-tYpcHEn-XKJAorf2xXmWw5HWOhrhyptTN7mbzmB_DEnmDyvyPiBIvhZASY0ga2eRMBygjJuHEQoZQHUzqZCh7I0aE4dPP1Bce4udHBCTtSdyLqadrAFVOdlFQqIyluXA6a3IZ_FqlgB59ofNNF---z3SN2n2PI6RtWggWkalwUjJXIWPNcsGKDUnOL6Pf_q2kMvU0" />
+                  <div
+                    className="absolute inset-0 bg-charcoal/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                    <span className="text-white text-[10px] font-bold uppercase tracking-widest">Hover for
+                      details</span>
                   </div>
                 </div>
-                <p className="text-sm text-slate-custom mb-8 line-clamp-1 leading-relaxed">Secure asset
-                  management platform with real-time analytics.</p>
-                <div className="mt-auto">
-                  <div className="grid grid-cols-2 gap-3 mb-4">
-                    <a className="flex items-center justify-center gap-2 py-3 bg-primary text-white dark:text-charcoal text-[10px] font-black uppercase tracking-widest amber-shadow hover:brightness-105 transition-all"
-                      href="#">
-                      Live Site
-                    </a>
-                    <a className="flex items-center justify-center gap-2 py-3 bg-white dark:bg-white/5 border dark:hover:bg-white/10 border-slate-200 dark:border-white/10 text-charcoal dark:text-white text-[10px] font-black uppercase tracking-widest hover:border-charcoal transition-all shadow-sm"
-                      href="#">
-                      <span className="material-symbols-outlined text-[14px]">terminal</span> View
-                      Code
-                    </a>
-                  </div>
-                  <a className="flex items-center justify-center w-full py-2.5 text-[10px] font-bold uppercase tracking-widest text-slate-500 hover:text-primary transition-colors bg-slate-50 dark:bg-charcoal rounded-sm border border-transparent dark:border-white/10 hover:border-primary/20"
-                    href="#project-modal-1">
-                    Details <span
-                      className="material-symbols-outlined text-[14px] ml-1">arrow_forward</span>
-                  </a>
-                </div>
-              </div>
-            </div>
-            <div
-              className="group bg-white dark:bg-charcoal border border-slate-100 dark:border-white/10 dark:hover:border-primary/30 rounded-sm overflow-hidden hover:border-primary/20 transition-all hover:shadow-2xl hover:-translate-y-2 flex flex-col h-full">
-              <div className="relative aspect-video overflow-hidden">
-                <img alt="Amber Health AI"
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuD78KGMFMJQNUYX-10xx7gGd_b81cAD04eXPesNeigQ32pBBG_fICKWKAI0zs-MWtfj0Tk1dl8BywiN8IjVZlTzKor53nvDH9vvGwV3q5Sctw8zw8GlF0Zzi8r14FtvzEv9enMTuu2An4CuTYavqhBXjdszlN50zwrpTXU8FEm6Z7hG8Ke5-48KLZDOtW61vv8e62HiS_epU0kf8z-79xX8cngLo5hMEAI18JLuaCo8py0yjBzMJSnnqvbR0tqcZCDvcBCF5KqmyOE" />
-              </div>
-              <div className="p-8 grow flex flex-col">
-                <div className="flex justify-between items-center mb-4">
-                  <h3 className="text-xl font-black group-hover:text-primary transition-colors">Amber
-                    Health AI</h3>
-                  <div className="flex gap-2">
-                    <span className="material-symbols-outlined text-slate-300 text-lg">psychology</span>
-                    <span className="material-symbols-outlined text-slate-300 text-lg">monitoring</span>
-                  </div>
-                </div>
-                <p className="text-sm text-slate-custom mb-8 line-clamp-1 leading-relaxed">Diagnostic
-                  interface leveraging machine learning for care.</p>
-                <div className="mt-auto">
-                  <div className="grid grid-cols-2 gap-3 mb-4">
-                    <a className="flex items-center justify-center gap-2 py-3 bg-primary text-white dark:text-charcoal text-[10px] font-black uppercase tracking-widest amber-shadow hover:brightness-105 transition-all"
-                      href="#">
-                      Live Site
-                    </a>
-                    <a className="flex items-center justify-center gap-2 py-3 bg-white dark:bg-white/5 border dark:hover:bg-white/10 border-slate-200 dark:border-white/10 text-charcoal dark:text-white text-[10px] font-black uppercase tracking-widest hover:border-charcoal transition-all shadow-sm"
-                      href="#">
-                      <span className="material-symbols-outlined text-[14px]">terminal</span> View
-                      Code
-                    </a>
-                  </div>
-                  <a className="flex items-center justify-center w-full py-2.5 text-[10px] font-bold uppercase tracking-widest text-slate-500 hover:text-primary transition-colors bg-slate-50 dark:bg-charcoal rounded-sm border border-transparent dark:border-white/10 hover:border-primary/20"
-                    href="#project-modal-1">
-                    Details <span
-                      className="material-symbols-outlined text-[14px] ml-1">arrow_forward</span>
-                  </a>
-                </div>
-              </div>
-            </div>
-            <div
-              className="group bg-white dark:bg-charcoal border border-slate-100 dark:border-white/10 dark:hover:border-primary/30 rounded-sm overflow-hidden hover:border-primary/20 transition-all hover:shadow-2xl hover:-translate-y-2 flex flex-col h-full">
-              <div className="relative aspect-video overflow-hidden">
-                <img alt="EcoLuxury Store"
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuA1zaWeMGvqzmSVNhYkJyhnui6VNLX6ZFpqTaywgXD452LcL2LDSy9y8T-sYw5my10P9diTMi49BlI5UxwamK9N-p1BBB0-vThoZhXr0Heo5Z22fdkqorvz8X-yXHtdlUxwdzUWkIJEC-q8DVQtd5MDHsmpeyZa2qRJfDb6qGY88VApz0qd7cZJ47VE4psHgBj4UUkb5Q8jvb1FxkbuQ9xW21O4gfKl769TS2IevFRl3bqGyU3uFCU_MSc-k76mZPQBHmA2nMQG_sY" />
-              </div>
-              <div className="p-8 grow flex flex-col">
-                <div className="flex justify-between items-center mb-4">
-                  <h3 className="text-xl font-black group-hover:text-primary transition-colors">EcoLuxury
-                    Store</h3>
-                  <div className="flex gap-2">
+                <div className="p-8 grow flex flex-col">
+                  <div class="flex justify-between items-center mb-3">
                     <span
-                      className="material-symbols-outlined text-slate-300 text-lg">shopping_cart</span>
-                    <span className="material-symbols-outlined text-slate-300 text-lg">bolt</span>
+                      class="text-[10px] font-black uppercase tracking-[0.2em] text-slate-500">{project.domain}
+                      • {project.date}</span>
+                    <div class="flex gap-2">
+                      <span class="material-symbols-outlined text-primary text-lg">psychology</span>
+                      <span class="material-symbols-outlined text-primary text-lg">monitoring</span>
+                    </div>
                   </div>
-                </div>
-                <p className="text-sm text-slate-custom mb-8 line-clamp-1 leading-relaxed">Headless
-                  storefront for sustainable luxury brands.</p>
-                <div className="mt-auto">
-                  <div className="grid grid-cols-2 gap-3 mb-4">
-                    <a className="flex items-center justify-center gap-2 py-3 bg-primary text-white dark:text-charcoal text-[10px] font-black uppercase tracking-widest amber-shadow hover:brightness-105 transition-all"
-                      href="#">
-                      Live Site
-                    </a>
-                    <a className="flex items-center justify-center gap-2 py-3 bg-white dark:bg-white/5 dark:hover:bg-white/10 border border-slate-200 dark:border-white/10 text-charcoal dark:text-white text-[10px] font-black uppercase tracking-widest hover:border-charcoal transition-all shadow-sm"
-                      href="#">
-                      <span className="material-symbols-outlined text-[14px]">terminal</span> View
-                      Code
+                    <h3 className="text-2xl font-black group-hover:text-primary dark:text-white transition-colors mb-2">{project.projectName}</h3>
+                    {/* <div className="flex gap-2">
+                      <span className="material-symbols-outlined text-slate-300 text-lg">code</span>
+                      <span className="material-symbols-outlined text-slate-300 text-lg">database</span>
+                      </div> */}
+                  <p className="text-sm text-slate-custom mb-8 line-clamp-1 leading-relaxed">Secure asset
+                    management platform with real-time analytics.</p>
+                  <div className="mt-auto">
+                    <div className="grid grid-cols-2 gap-3 mb-4">
+                      <a className="flex items-center justify-center gap-2 py-3 bg-primary text-white dark:text-charcoal text-[10px] font-black uppercase tracking-widest amber-shadow hover:brightness-105 transition-all"
+                        href="#">
+                        Live Site
+                      </a>
+                      <a className="flex items-center justify-center gap-2 py-3 bg-white dark:bg-white/5 border dark:hover:bg-white/10 border-slate-200 dark:border-white/10 text-charcoal dark:text-white text-[10px] font-black uppercase tracking-widest hover:border-charcoal transition-all shadow-sm"
+                        href="#">
+                        <span className="material-symbols-outlined text-[14px]">terminal</span> View
+                        Code
+                      </a>
+                    </div>
+                    <a className="flex items-center justify-center w-full py-2.5 text-[10px] font-bold uppercase tracking-widest text-slate-500 hover:text-primary transition-colors bg-slate-50 dark:bg-charcoal rounded-sm border border-transparent dark:border-white/10 hover:border-primary/20"
+                      href="#project-modal-1">
+                      Details <span
+                        className="material-symbols-outlined text-[14px] ml-1">arrow_forward</span>
                     </a>
                   </div>
-                  <a className="flex items-center justify-center w-full py-2.5 text-[10px] font-bold uppercase tracking-widest text-slate-500 hover:text-primary transition-colors bg-slate-50 dark:bg-charcoal rounded-sm border border-transparent dark:border-white/10 hover:border-primary/20"
-                    href="#project-modal-1">
-                    Details <span
-                      className="material-symbols-outlined text-[14px] ml-1">arrow_forward</span>
-                  </a>
                 </div>
               </div>
-            </div>
+            ))}
           </div>
         </div>
       </section>

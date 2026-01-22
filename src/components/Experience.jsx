@@ -29,7 +29,7 @@ const Experience = () => {
                         <li key={index} className="flex gap-4">
                           <span
                             className="material-symbols-outlined text-primary text-sm mt-1">check_circle</span>
-                          <span className='text-sm font-normal'>{list}</span>
+                          <span className='text-sm font-normal dark:text-slate-custom'>{list}</span>
                         </li>
                       ))}
                     </ul>
@@ -39,7 +39,7 @@ const Experience = () => {
             </div>
             <div className="lg:col-span-4">
               <div className="sticky top-32">
-                <div className="bg-charcoal p-10 rounded-sm text-white shadow-2xl dark:bg-card-bg dark:border-white/5 dark:shadow-[0_10px_40px_rgba(0,0,0,0.03)]">
+                <div className="bg-charcoal p-10 rounded-sm text-white shadow-2xl dark:bg-card-bg dark:border dark:border-white/5 dark:shadow-[0_10px_40px_rgba(0,0,0,0.03)]">
                   <div className="flex items-center gap-4 mb-8">
                     <div className="size-10 bg-primary rounded-lg flex items-center justify-center">
                       <span

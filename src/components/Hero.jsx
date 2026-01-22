@@ -88,12 +88,12 @@ const Hero = () => {
                   Projects</p>
               </div>
               <div
-                className="col-span-2 bg-charcoal p-10 rounded-sm text-white flex items-center justify-between shadow-2xl">
+                className="col-span-2 bg-charcoal dark:bg-primary p-10 rounded-sm text-white flex items-center justify-between shadow-2xl">
                 <div>
-                  <p className="text-[11px] font-bold text-slate-400 uppercase tracking-[0.2em] mb-4">
+                  <p className="text-[11px] font-bold text-slate-400 dark:text-charcoal/60 uppercase tracking-[0.2em] mb-4">
                     Operational Base</p>
-                  <p className="text-3xl font-black tracking-tight">Amsterdam, NL</p>
-                  <p className="text-xs text-primary font-bold mt-2 uppercase tracking-widest">Global
+                  <p className="text-3xl font-black dark:text-charcoal tracking-tight">Amsterdam, NL</p>
+                  <p className="text-xs text-primary dark:text-charcoal/80 font-bold mt-2 uppercase tracking-widest">Global
                     Availability</p>
                 </div>
                 <div
