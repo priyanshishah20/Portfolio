@@ -47,16 +47,15 @@ const Projects = () => {
                       <span className="material-symbols-outlined text-slate-300 text-lg">code</span>
                       <span className="material-symbols-outlined text-slate-300 text-lg">database</span>
                       </div> */}
-                  <p className="text-sm text-slate-custom mb-8 line-clamp-1 leading-relaxed">Secure asset
-                    management platform with real-time analytics.</p>
+                  <p className="text-sm text-slate-custom mb-8 line-clamp-1 leading-relaxed">{project.projectInfo}</p>
                   <div className="mt-auto">
                     <div className="grid grid-cols-2 gap-3 mb-4">
                       <a className="flex items-center justify-center gap-2 py-3 bg-primary text-white dark:text-charcoal text-[10px] font-black uppercase tracking-widest amber-shadow hover:brightness-105 transition-all"
-                        href="#">
+                        href={project.liveUrl} target='_blank'>
                         Live Site
                       </a>
                       <a className="flex items-center justify-center gap-2 py-3 bg-white dark:bg-white/5 border dark:hover:bg-white/10 border-slate-200 dark:border-white/10 text-charcoal dark:text-white text-[10px] font-black uppercase tracking-widest hover:border-charcoal transition-all shadow-sm"
-                        href="#">
+                        href={project.viewCode} target='_blank'>
                         <span className="material-symbols-outlined text-[14px]">terminal</span> View
                         Code
                       </a>
