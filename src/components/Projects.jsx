@@ -23,9 +23,9 @@ const Projects = () => {
               <div key={project.id}
                 className="group bg-white dark:bg-charcoal border border-slate-100 dark:border-white/10 dark:hover:border-primary/30 rounded-sm overflow-hidden hover:border-primary/20 transition-all hover:shadow-2xl hover:-translate-y-2 flex flex-col h-full">
                 <div className="relative aspect-video overflow-hidden">
-                  <img alt="Gold Standard Fintech"
+                  <img alt={project.projectName}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVFAzYVVwdxdZcIpykgqBQL3HfFfUv-wRbXVR8zv483X-mQ1CLeYyupYz8LKPV576n1f67p-tYpcHEn-XKJAorf2xXmWw5HWOhrhyptTN7mbzmB_DEnmDyvyPiBIvhZASY0ga2eRMBygjJuHEQoZQHUzqZCh7I0aE4dPP1Bce4udHBCTtSdyLqadrAFVOdlFQqIyluXA6a3IZ_FqlgB59ofNNF---z3SN2n2PI6RtWggWkalwUjJXIWPNcsGKDUnOL6Pf_q2kMvU0" />
+                    src={project.projectImage} />
                   <div
                     className="absolute inset-0 bg-charcoal/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
                     <span className="text-white text-[10px] font-bold uppercase tracking-widest">Hover for
@@ -33,13 +33,13 @@ const Projects = () => {
                   </div>
                 </div>
                 <div className="p-8 grow flex flex-col">
-                  <div class="flex justify-between items-center mb-3">
+                  <div className="flex justify-between items-center mb-3">
                     <span
-                      class="text-[10px] font-black uppercase tracking-[0.2em] text-slate-500">{project.domain}
+                      className="text-[10px] font-black uppercase tracking-[0.2em] text-slate-500">{project.domain}
                       • {project.date}</span>
-                    <div class="flex gap-2">
-                      <span class="material-symbols-outlined text-primary text-lg">psychology</span>
-                      <span class="material-symbols-outlined text-primary text-lg">monitoring</span>
+                    <div className="flex gap-2">
+                      <span className="material-symbols-outlined text-primary text-lg">psychology</span>
+                      <span className="material-symbols-outlined text-primary text-lg">monitoring</span>
                     </div>
                   </div>
                     <h3 className="text-2xl font-black group-hover:text-primary dark:text-white transition-colors mb-2">{project.projectName}</h3>

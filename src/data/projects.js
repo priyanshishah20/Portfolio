@@ -1,8 +1,12 @@
+import NetflixImage from '../assets/images/netflix.png';
+import FarmImage from '../assets/images/farm.png';
+
 const projects = [
     {
         id: '01',
         projectName: 'Netflix',
         projectInfo: 'React Frontend Developer',
+        projectImage: NetflixImage,
         domain: 'Ecommerce',
         date: '2025',
         liveUrl: 'https://netflix-szlr.onrender.com',
@@ -12,6 +16,7 @@ const projects = [
         id: '02',
         projectName: 'Organic Farm',
         projectInfo: 'Frontend Developer - II',
+        projectImage: FarmImage,
         domain: 'Fintech',
         date: '2025',
         liveUrl: 'https://taaza-farm.onrender.com',

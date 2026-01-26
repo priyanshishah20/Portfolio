@@ -31,6 +31,7 @@ const Skills = () => {
                   className="material-symbols-outlined text-sm">verified</span> React</div>
                 <div className="skill-pill-primary dark:text-primary dark:bg-primary/10 dark:border-primary/30 dark:border dark:shadow-none"><span
                   className="material-symbols-outlined text-sm">verified</span> JavaScript</div>
+                <div className="skill-pill-secondary dark:border-white/10 dark:text-[#94a3b8] dark:bg-white/5">Tailwind CSS</div>
                 <div className="skill-pill-secondary dark:border-white/10 dark:text-[#94a3b8] dark:bg-white/5">jQuery</div>
                 <div className="skill-pill-secondary dark:border-white/10 dark:text-[#94a3b8] dark:bg-white/5">HTML5</div>
                 <div className="skill-pill-secondary dark:border-white/10 dark:text-[#94a3b8] dark:bg-white/5">CSS3</div>
@@ -52,11 +53,10 @@ const Skills = () => {
                 <div className="skill-pill-primary dark:text-primary dark:bg-primary/10 dark:border-primary/30 dark:border dark:shadow-none"><span
                   className="material-symbols-outlined text-sm">verified</span> Figma</div>
                 <div className="skill-pill-primary dark:text-primary dark:bg-primary/10 dark:border-primary/30 dark:border dark:shadow-none"><span
-                  className="material-symbols-outlined text-sm">verified</span> Tailwind CSS</div>
-                <div className="skill-pill-secondary dark:border-white/10 dark:text-[#94a3b8] dark:bg-white/5">Photoshop</div>
+                  className="material-symbols-outlined text-sm">verified</span> UX Research</div>
                 <div className="skill-pill-secondary dark:border-white/10 dark:text-[#94a3b8] dark:bg-white/5">Prototyping</div>
+                <div className="skill-pill-secondary dark:border-white/10 dark:text-[#94a3b8] dark:bg-white/5">Photoshop</div>
                 <div className="skill-pill-secondary dark:border-white/10 dark:text-[#94a3b8] dark:bg-white/5">Illustrator</div>
-                <div className="skill-pill-secondary dark:border-white/10 dark:text-[#94a3b8] dark:bg-white/5">UX Research</div>
               </div>
             </div>
             <div className="space-y-10">
@@ -71,8 +71,8 @@ const Skills = () => {
                 <div className="skill-pill-primary dark:text-primary dark:bg-primary/10 dark:border-primary/30 dark:border dark:shadow-none">
                   <span className="material-symbols-outlined text-sm">verified</span> Git / GitHub</div>
                 <div className="skill-pill-primary dark:text-primary dark:bg-primary/10 dark:border-primary/30 dark:border dark:shadow-none">
-                <span className="material-symbols-outlined text-sm">verified</span> Cursor</div>
-                <div className="skill-pill-secondary dark:border-white/10 dark:text-[#94a3b8] dark:bg-white/5">VS Code</div>
+                <span className="material-symbols-outlined text-sm">verified</span> VS Code</div>
+                <div className="skill-pill-secondary dark:border-white/10 dark:text-[#94a3b8] dark:bg-white/5">Cursor</div>
                 <div className="skill-pill-secondary dark:border-white/10 dark:text-[#94a3b8] dark:bg-white/5">Visual Studio</div>
                 <div className="skill-pill-secondary dark:border-white/10 dark:text-[#94a3b8] dark:bg-white/5">Stitch</div>
                 <div className="skill-pill-secondary dark:border-white/10 dark:text-[#94a3b8] dark:bg-white/5">Vercel</div>

@@ -12,8 +12,7 @@ const Contact = () => {
               <h2 className="text-4xl sm:text-5xl font-black tracking-tighter mb-8 leading-[0.95] lg:max-w-64">Let's Work Together
               </h2>
               <p className="text-slate-400 text-base mb-12 max-w-md leading-relaxed">
-                Currently accepting new projects and consulting opportunities. Reach out if you have a
-                bold idea waiting to be built.
+                Open to new projects and collaborations. If you have an idea you'd like to bring to life, let's connect.
               </p>
               <div className="space-y-8 mb-0 sm:mb-16">
                 <div className="flex items-center gap-6 group">
@@ -33,8 +32,7 @@ const Contact = () => {
                     <span className="material-symbols-outlined group-hover:text-charcoal">share_location</span>
                   </div>
                   <div>
-                    <p className="text-[10px] font-bold uppercase tracking-widest text-slate-500">Global
-                      HQ</p>
+                    <p className="text-[10px] font-bold uppercase tracking-widest text-slate-500">Location</p>
                     <p className="text-base font-medium">Mumbai, Maharashtra, India</p>
                   </div>
                 </div>
@@ -63,7 +61,7 @@ const Contact = () => {
                       placeholder="youremail@example.com" type="email" />
                   </div>
                 </div>
-                <div className="space-y-2">
+                {/* <div className="space-y-2">
                   <label
                     className="text-[10px] font-bold uppercase tracking-widest text-slate-400">Project Type</label>
                   <select
@@ -73,6 +71,13 @@ const Contact = () => {
                     <option>SaaS Platform</option>
                     <option>Consultancy</option>
                   </select>
+                </div> */}
+                <div className="space-y-2">
+                  <label
+                    className="text-[10px] font-bold uppercase tracking-widest text-slate-400">Subject</label>
+                  <input
+                      className="text-sm w-full bg-slate-50 dark:bg-charcoal border-none px-3 py-3 text-charcoal dark:text-white focus:ring-2 focus:ring-primary rounded-sm transition-all"
+                      placeholder="What is this regarding?" type="text" />
                 </div>
                 <div className="space-y-2">
                   <label className="text-[10px] font-bold uppercase tracking-widest text-slate-400">Message</label>

@@ -16,8 +16,7 @@ const Hero = () => {
                     className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
                   <span className="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
                 </span>
-                <span
-                  className="text-[10px] font-extrabold uppercase tracking-[0.15em] text-primary">Available for hire</span>
+                <span className="text-[10px] font-extrabold uppercase tracking-[0.15em] text-primary">Available for hire</span>
               </div>
               <h1 className="text-5xl sm:text-6xl lg:text-[96px] font-bold leading-[0.95] tracking-tight text-charcoal dark:text-white">
                 Crafting <br />
@@ -34,15 +33,14 @@ const Hero = () => {
                 href="#projects">
                 View Projects
               </a>
-              <button
-                className="flex items-center justify-center rounded-sm bg-white border-2 border-charcoal/5 py-3 px-8 text-charcoal text-xs font-semibold dark:font-black uppercase tracking-[0.1em] hover:bg-white hover:border-charcoal/20 transition-all dark:bg-white/5 dark:text-white dark:hover:bg-white/10 dark:border-white/10">
-                <span className="material-symbols-outlined mr-3 text-[20px]">description</span>
-                View Portfolio
-              </button>
+              <a className="flex items-center justify-center rounded-sm bg-white border-2 border-charcoal/5 py-3 px-8 text-charcoal text-xs font-semibold dark:font-black uppercase tracking-[0.1em] hover:bg-white hover:border-charcoal/20 transition-all dark:bg-white/5 dark:text-white dark:hover:bg-white/10 dark:border-white/10"
+                href="#projects">
+                <span className="material-symbols-outlined mr-3 text-[20px]">email</span>
+                Get in Touch
+              </a>
             </div>
-            <div className="flex flex-col gap-5 pt-4">
-              <span className="text-[12px] font-bold uppercase tracking-[0.3em] text-slate-400">Core
-                Stack</span>
+            {/* <div className="flex flex-col gap-5 pt-4">
+              <span className="text-[12px] font-bold uppercase tracking-[0.3em] text-slate-400">Core Stack</span>
               <div className="flex flex-wrap gap-8 items-center">
                 <div className="flex items-center gap-2.5 group cursor-default">
                   <span
@@ -54,54 +52,86 @@ const Hero = () => {
                     className="material-symbols-outlined text-primary group-hover:scale-110 transition-transform">category</span>
                   <span className="text-sm font-black uppercase dark:text-white">Javascript</span>
                 </div>
-                {/* <div className="flex items-center gap-2.5 group cursor-default">
-                  <span
-                    className="material-symbols-outlined text-primary group-hover:scale-110 transition-transform">database</span>
-                  <span className="text-sm font-black tracking-tight uppercase">PostgreSQL</span>
-                </div> */}
                 <div className="flex items-center gap-2.5 group cursor-default">
                   <span
                     className="material-symbols-outlined text-primary group-hover:scale-110 transition-transform">palette</span>
                   <span className="text-sm font-black uppercase dark:text-white">Figma</span>
                 </div>
               </div>
-            </div>
+            </div> */}
           </div>
           <div className="lg:col-span-5 w-full">
-            <div className="grid grid-cols-2 gap-5">
+            <div class="relative">
+              <div class="absolute -inset-4 bg-primary/5 rounded-2xl -rotate-2"></div>
               <div
-                className="bg-white dark:bg-card-bg dark:border-white/5 p-8 sm:p-10 border border-slate-100 shadow-[0_10px_40px_rgba(0,0,0,0.03)] rounded-sm">
-                <p className="text-[11px] font-bold text-slate-400 uppercase tracking-[0.2em] mb-4">
-                  Experience</p>
-                <p className="text-4xl sm:text-5xl font-black text-charcoal dark:text-white">04<span
-                  className="text-primary font-bold">.</span></p>
-                <p className="text-xs font-bold text-slate-custom mt-2 uppercase tracking-wide">Years
-                  Proficient</p>
-              </div>
-              <div
-                className="bg-white dark:bg-card-bg dark:border-white/5 p-8 sm:p-10 border border-slate-100 shadow-[0_10px_40px_rgba(0,0,0,0.03)] rounded-sm">
-                <p className="text-[11px] font-bold text-slate-400 uppercase tracking-[0.2em] mb-4">Success
-                </p>
-                <p className="text-4xl sm:text-5xl font-black text-charcoal dark:text-white">10<span
-                  className="text-primary font-bold">+</span></p>
-                <p className="text-xs font-bold text-slate-custom mt-2 uppercase tracking-wide">Client
-                  Projects</p>
-              </div>
-              <div
-                className="col-span-2 bg-charcoal dark:bg-primary p-10 rounded-sm text-white flex items-center justify-between shadow-2xl">
-                <div>
-                  <p className="text-[11px] font-bold text-slate-400 dark:text-charcoal/60 uppercase tracking-[0.2em] mb-4">
-                    Operational Base</p>
-                  <p className="text-3xl font-black dark:text-charcoal tracking-tight">Amsterdam, NL</p>
-                  <p className="text-xs text-primary dark:text-charcoal/80 font-bold mt-2 uppercase tracking-widest">Global
-                    Availability</p>
+                class="relative bg-white dark:bg-white/5 dark:border-white/10 border border-slate-200 rounded-sm p-8 shadow-2xl shadow-charcoal/5">
+                <div class="flex items-center justify-between mb-10">
+                  <h2 class="text-[11px] font-black uppercase tracking-[0.2em] text-slate-400">Quick Glance
+                  </h2>
+                  <span class="material-symbols-outlined text-primary text-2xl">bolt</span>
                 </div>
-                <div
-                  className="size-24 bg-center bg-cover rounded-sm grayscale hover:grayscale-0 transition-all duration-500 border-2 border-white/10"
-                  style={{
-                    backgroundImage: `url("https://lh3.googleusercontent.com/aida-public/AB6AXuCbswp1h20yVRJ_ftrprt4ZdK0MhIFI1MT7lHjGSA7yQAlddyzsyxeh7QpQ8qiOtOCLGizqwtgSDZ0IboubhLdrcKsKgiZH9z_dMtwh3fOFEPBZ81Ni_e6J40le9aPHnaMgQ3NIulzrUnDQul4Lsu2EbjjVW_vTuiEwclNltsxcygu1oLm3I3RTmaCQwZFAM5DkhQdh6y6yTOK_fhHVwiEPBhY9omYoLFYYurElpjdapz6QSFfkEnI5ZBB5IMi0NqC5Vy2muB5rLaA")`
-                  }}
-                />
+                <div class="space-y-10">
+                  <div class="flex items-start gap-6">
+                    <div class="text-4xl font-black text-charcoal dark:text-white lining-nums">03<span
+                      class="text-primary">+</span></div>
+                    <div>
+                      <p class="text-xs font-black uppercase tracking-wider text-charcoal dark:text-white">Years of
+                        Experience</p>
+                      <p class="text-xs text-slate-custom mt-1">Delivering robust web solutions across
+                        diverse industries.</p>
+                    </div>
+                  </div>
+                  <div class="flex items-start gap-6">
+                    <div class="flex flex-col gap-2">
+                      <div class="size-10 rounded bg-primary/10 flex items-center justify-center">
+                        <span class="material-symbols-outlined text-primary">layers</span>
+                      </div>
+                    </div>
+                    <div class="flex-1">
+                      <p class="text-xs font-black uppercase tracking-wider text-charcoal dark:text-white mb-3">Key
+                        Tech Stack</p>
+                      <div class="flex flex-wrap gap-2">
+                        <span
+                          class="px-2 py-1 bg-primary/10 text-primary border border-primary/10 rounded text-[9px] font-bold uppercase tracking-tighter">React</span>
+                        <span
+                          class="px-2 py-1 bg-primary/10 text-primary border border-primary/10 rounded text-[9px] font-bold uppercase tracking-tighter">JavaScript</span>
+                        <span
+                          class="px-2 py-1 bg-primary/10 text-primary border border-primary/10 rounded text-[9px] font-bold uppercase tracking-tighter">Figma</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="flex items-start gap-6">
+                    <div class="size-10 rounded bg-charcoal flex items-center justify-center">
+                      <span class="material-symbols-outlined text-white text-xl">location_on</span>
+                    </div>
+                    <div>
+                      <p class="text-xs font-black uppercase tracking-wider text-charcoal dark:text-white">Location
+                      </p>
+                      <p class="text-sm font-medium text-slate-custom mt-1 tracking-tighter">
+                        Mumbai, Maharashtra, India</p>
+                    </div>
+                  </div>
+                </div>
+                {/* <div class="mt-12 pt-8 border-t border-slate-100 flex items-center justify-between">
+                                <div class="flex -space-x-3">
+                                    <div
+                                        class="size-10 rounded-full border-2 border-white bg-slate-200 flex items-center justify-center overflow-hidden">
+                                        <img alt="Client" class="w-full h-full object-cover grayscale"
+                                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_e98jtHRObH41o0Ug1fqeurXSjz_M1iIeeqbu9p787P8jtWvbg7TheaCFvv8xwi8E--JQIkhW5kxua0DPRNY6c6WDZ57b78JCVfvJEYSFJV5atM9nIaddcfMIr5YIRAdZbCc71j9d7u6TfhwfhbeBaAY4WPqSrnqRP6YIucKXEasOJHTud4ImP-RWSpd1Tfn8-8He9ccYLtMzo1ggplkvQO3IziN2aWFoh3kLfGu4NcHbD8G2SG9qE5UWOiVddq8kBBJNmLFErTA" />
+                                    </div>
+                                    <div
+                                        class="size-10 rounded-full border-2 border-white bg-slate-200 flex items-center justify-center overflow-hidden">
+                                        <img alt="Client" class="w-full h-full object-cover grayscale"
+                                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuN1m4mvwG0t7uQhhr8mrFKLBFKExRi1ajKmOGX5XZfHcOf58aW21aGb1zyW7-y-n9TVYmXnSKT0CTxBtNTDqXq4jPnzClmqY5s4xSZiU6Rq78onNli8UTJWTZTsfgooqVNsgBv2dyLdbLcWnalkUmwbt47JtcLMKHK9n2F_BRdhgIM6uS2iy9bTgj6JbF0SlYDRYRQU3cmxecOUK_ba7k6to2UTqjBycHUXJIbQdEMyC8zIAFBtPD_ojUhw-5p1bK7woYFUbE8qs" />
+                                    </div>
+                                    <div
+                                        class="size-10 rounded-full border-2 border-white bg-primary flex items-center justify-center text-[10px] font-black text-white">
+                                        +50
+                                    </div>
+                                </div>
+                                <span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Satisfied
+                                    Clients</span>
+                            </div> */}
               </div>
             </div>
           </div>
