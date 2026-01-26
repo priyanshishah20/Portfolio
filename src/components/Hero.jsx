@@ -18,7 +18,7 @@ const Hero = () => {
                 </span>
                 <span className="text-[10px] font-extrabold uppercase tracking-[0.15em] text-primary">Available for hire</span>
               </div>
-              <h1 className="text-6xl sm:text-[68px] lg:text-[90px] font-bold leading-[0.95] tracking-tight text-charcoal dark:text-white">
+              <h1 className="text-[68px] lg:text-[90px] font-bold leading-[0.95] tracking-tight text-charcoal dark:text-white">
                 Crafting <br />
                 <span className="text-primary italic">premium</span> <br />
                 solutions.
