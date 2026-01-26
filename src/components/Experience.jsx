@@ -23,10 +23,10 @@ const Experience = () => {
                       ${index === 0 ? 'text-primary border-primary' : 'text-slate-400 group-hover:text-primary group-hover:border-primary transition-colors border-slate-200 dark:border-white/10'} `}>
                       {item.id}</div>
                     {/* <p className="text-xs font-black uppercase tracking-widest text-slate-400 mb-2">{item.timePeriod}</p> */}
-                    <div className='flex justify-between'>
-                      <h3 className="text-xl sm:text-xl font-black mb-1 text-charcoal dark:text-white">{item.companyRole}</h3>
+                    <div className='flex flex-wrap sm:flex-nowrap gap-2 sm:gap-0 flex-col-reverse sm:flex-row justify-between'>
+                      <h3 className="text-lg sm:text-xl font-black mb-1 text-charcoal dark:text-white">{item.companyRole}</h3>
                       <div>
-                        <div className="px-3 py-1 text-[9px] font-extrabold uppercase tracking-[0.15em] text-primary rounded-full bg-primary/10 border border-primary/20 shadow-sm w-fit dark:bg-white/5 dark:border-white/10">
+                        <div className="px-3 py-1 text-[8px] sm:text-[9px] font-extrabold uppercase tracking-[0.15em] text-primary rounded-full bg-primary/10 border border-primary/20 shadow-sm w-fit dark:bg-white/5 dark:border-white/10">
                           {item.timePeriod}
                         </div>
                       </div>

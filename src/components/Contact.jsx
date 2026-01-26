@@ -3,7 +3,7 @@ import React from 'react'
 const Contact = () => {
   return (
     <>
-      <section className="w-full py-20 bg-charcoal text-white relative" id="contact">
+      <section className="w-full pt-20 pb-10 sm:py-20 bg-charcoal text-white relative" id="contact">
         <div className="max-w-360 mx-auto px-6 lg:px-24">
           <div className="grid lg:grid-cols-2 gap-20">
             <div>

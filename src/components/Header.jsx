@@ -1,7 +1,16 @@
 import React from 'react'
 import DarkModeToggle from './DarkModeToggle'
+import useScrollSpy from '../hooks/useScrollSpy'
 
 const Header = () => {
+  const activeSection = useScrollSpy();
+
+  const linkClass = (id) =>
+    `text-[11px] font-bold uppercase tracking-widest transition-colors ${
+      activeSection === id
+        ? "text-primary"
+        : "text-slate-custom hover:text-primary"
+    }`;
   
   return (
     <>
@@ -9,18 +18,18 @@ const Header = () => {
         <div className="flex items-center justify-between px-6 py-5 lg:px-24 max-w-360 mx-auto w-full">
           <div className="flex items-center gap-2.5">
             <img src={`/3d.png`} className='size-7' />
-            <span className="text-base font-bold tracking-tighter uppercase dark:text-white">priyanshi Shah</span>
+            <span className="text-xs sm:text-base font-bold tracking-tighter uppercase dark:text-white">priyanshi Shah</span>
           </div>
           <nav className="hidden md:flex items-center gap-10">
-            <a className="text-[11px] font-bold uppercase tracking-widest text-slate-custom hover:text-primary transition-colors"
+            <a className={linkClass("hero")}
               href="#hero">Home</a>
-            <a className="text-[11px] font-bold uppercase tracking-widest text-slate-custom hover:text-primary transition-colors"
+            <a className={linkClass("skills")}
               href="#skills">Skills</a>
-            <a className="text-[11px] font-bold uppercase tracking-widest text-slate-custom hover:text-primary transition-colors"
+            <a className={linkClass("experience")}
               href="#experience">Experience</a>
-            <a className="text-[11px] font-bold uppercase tracking-widest text-slate-custom hover:text-primary transition-colors"
+            <a className={linkClass("projects")}
               href="#projects">Projects</a>
-            <a className="text-[11px] font-bold uppercase tracking-widest text-slate-custom hover:text-primary transition-colors"
+            <a className={linkClass("contact")}
               href="#contact">Contact</a>
           </nav>
           <div className="flex items-center gap-6">
