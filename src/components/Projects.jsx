@@ -1,7 +1,10 @@
-import React from 'react'
+import React, { useState } from 'react'
 import projects from '../data/projects'
+import ProjectModal from './ProjectModal'
 
 const Projects = () => {
+  const [activeProject, setActiveProject] = useState(null);
+  
   return (
     <>
       <section className="w-full bg-slate-50 dark:bg-[#1A1A1A] py-20 border-y border-slate-200/60 dark:border-white/10" id="projects">
@@ -28,43 +31,36 @@ const Projects = () => {
                     src={project.projectImage} />
                   <div
                     className="absolute inset-0 bg-charcoal/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-                    <span className="text-white text-[10px] font-bold uppercase tracking-widest">Hover for
-                      details</span>
+                    <span className="text-white text-[10px] font-bold uppercase tracking-widest"></span>
                   </div>
                 </div>
                 <div className="p-8 grow flex flex-col">
-                  <div className="flex justify-between items-center mb-3">
-                    <span
-                      className="text-[10px] font-black uppercase tracking-[0.2em] text-slate-500">{project.domain}
-                      • {project.date}</span>
-                    <div className="flex gap-2">
-                      <span className="material-symbols-outlined text-primary text-lg">psychology</span>
-                      <span className="material-symbols-outlined text-primary text-lg">monitoring</span>
-                    </div>
+                  <div>
+                    {project.techStack && project.techStack.map((tech, idx) => (
+                      <span key={idx}
+                        className="inline-block px-2.5 py-1 mr-2 mb-2 bg-primary/5 border border-primary dark:border-primary/20 text-primary text-[9px] font-bold rounded-full tracking-wider">
+                        {tech}
+                      </span>
+                    ))}
                   </div>
                     <h3 className="text-2xl font-black group-hover:text-primary dark:text-white transition-colors mb-2">{project.projectName}</h3>
-                    {/* <div className="flex gap-2">
-                      <span className="material-symbols-outlined text-slate-300 text-lg">code</span>
-                      <span className="material-symbols-outlined text-slate-300 text-lg">database</span>
-                      </div> */}
-                  <p className="text-sm text-slate-custom mb-8 line-clamp-1 leading-relaxed">{project.projectInfo}</p>
+                  <p className="text-sm text-slate-custom mb-8 line-clamp-2 leading-relaxed">{project.projectInfo}</p>
                   <div className="mt-auto">
                     <div className="grid grid-cols-2 gap-3 mb-4">
                       <a className="flex items-center justify-center gap-2 py-3 bg-primary text-white dark:text-charcoal text-[10px] font-black uppercase tracking-widest amber-shadow hover:brightness-105 transition-all"
                         href={project.liveUrl} target='_blank'>
                         Live Site
                       </a>
-                      <a className="flex items-center justify-center gap-2 py-3 bg-white dark:bg-white/5 border dark:hover:bg-white/10 border-slate-200 dark:border-white/10 text-charcoal dark:text-white text-[10px] font-black uppercase tracking-widest hover:border-charcoal transition-all shadow-sm"
+                      <a className="flex items-center justify-center gap-2 py-3 bg-white dark:bg-white/5 border dark:hover:bg-white/10 border-slate-200 dark:border-white/10 text-charcoal dark:text-white text-[10px] font-black uppercase tracking-widest hover:border-charcoal/20 transition-all shadow-sm"
                         href={project.viewCode} target='_blank'>
-                        <span className="material-symbols-outlined text-[14px]">terminal</span> View
-                        Code
+                        <span className="material-symbols-outlined text-[14px]">terminal</span> View Code
                       </a>
                     </div>
-                    <a className="flex items-center justify-center w-full py-2.5 text-[10px] font-bold uppercase tracking-widest text-slate-500 hover:text-primary transition-colors bg-slate-50 dark:bg-charcoal rounded-sm border border-transparent dark:border-white/10 hover:border-primary/20"
-                      href="#project-modal-1">
+                    <button type='button' className="flex items-center justify-center w-full py-2.5 text-[10px] font-bold uppercase tracking-widest text-slate-500 hover:text-primary transition-colors bg-slate-50 dark:bg-charcoal rounded-sm border border-transparent dark:border-white/10 hover:border-primary/20"
+                       onClick={() => setActiveProject(project)}>
                       Details <span
                         className="material-symbols-outlined text-[14px] ml-1">arrow_forward</span>
-                    </a>
+                    </button>
                   </div>
                 </div>
               </div>
@@ -72,7 +68,14 @@ const Projects = () => {
           </div>
         </div>
       </section>
-      <div className="fixed inset-0 z-200 hidden items-center justify-center p-6 bg-charcoal/90 backdrop-blur-sm transition-all"
+      {/* Modal */}
+      {activeProject && (
+        <ProjectModal
+          project={activeProject}
+          onClose={() => setActiveProject(null)}
+        />
+      )}
+      {/* <div className="fixed inset-0 z-200 hidden items-center justify-center p-6 bg-charcoal/90 backdrop-blur-sm transition-all"
         id="project-modal-1">
         <div className="bg-white w-full max-w-5xl max-h-[90vh] overflow-y-auto rounded-sm relative shadow-2xl">
           <a className="absolute top-6 right-6 z-10 size-10 bg-white shadow-lg rounded-full flex items-center justify-center hover:bg-primary hover:text-white transition-colors"
@@ -128,7 +131,7 @@ const Projects = () => {
             </div>
           </div>
         </div>
-      </div>
+      </div> */}
     </>
   )
 }

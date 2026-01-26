@@ -13,17 +13,25 @@ const Experience = () => {
           </div>
           <div className="grid lg:grid-cols-12 gap-20">
             <div className="lg:col-span-8">
-              <div className="relative space-y-10">
+              <div className="relative flex flex-col gap-y-12">
+                {/* <div className="relative space-y-10"> */}
                 <div className="absolute left-[23px] top-4 bottom-0 w-0.5 bg-slate-200 dark:bg-white/10"></div>
                 {experience.map((item, index) => (
                   <div key={index} className="relative pl-16 sm:pl-20 group">
                     <div
                       className={`text-xs sm:text-sm absolute left-0 top-0 size-10 sm:size-12 bg-white dark:bg-charcoal border-4 rounded-full z-10 flex items-center justify-center font-black shadow-lg
-                      ${index === 0? 'text-primary border-primary' : 'text-slate-400 group-hover:text-primary group-hover:border-primary transition-colors border-slate-200 dark:border-white/10'} `}>
+                      ${index === 0 ? 'text-primary border-primary' : 'text-slate-400 group-hover:text-primary group-hover:border-primary transition-colors border-slate-200 dark:border-white/10'} `}>
                       {item.id}</div>
-                    <p className="text-xs font-black uppercase tracking-widest text-slate-400 mb-2">{item.timePeriod}</p>
-                    <h3 className="text-xl sm:text-2xl font-black mb-1 text-charcoal dark:text-white">{item.companyRole}</h3>
-                    <p className="text-primary font-bold text-xs sm:text-sm uppercase tracking-widest mb-6">{item.companyName}</p>
+                    {/* <p className="text-xs font-black uppercase tracking-widest text-slate-400 mb-2">{item.timePeriod}</p> */}
+                    <div className='flex justify-between'>
+                      <h3 className="text-xl sm:text-xl font-black mb-1 text-charcoal dark:text-white">{item.companyRole}</h3>
+                      <div>
+                        <div className="px-3 py-1 text-[9px] font-extrabold uppercase tracking-[0.15em] text-primary rounded-full bg-primary/10 border border-primary/20 shadow-sm w-fit dark:bg-white/5 dark:border-white/10">
+                          {item.timePeriod}
+                        </div>
+                      </div>
+                    </div>
+                    <p className="text-primary font-bold text-xs sm:text-sm mb-6">{item.companyName}</p>
                     <ul className="space-y-4 text-slate-custom font-medium max-w-xl">
                       {item.work.map((list, index) => (
                         <li key={index} className="flex gap-4">
@@ -52,7 +60,7 @@ const Experience = () => {
                       <p
                         className="text-[10px] font-black uppercase tracking-widest text-slate-500 mb-1">
                         Projects Delivered</p>
-                      <p className="text-2xl font-black">120<span className="text-primary">+</span></p>
+                      <p className="text-2xl font-black">80<span className="text-primary">+</span></p>
                     </div>
                     <div>
                       <p

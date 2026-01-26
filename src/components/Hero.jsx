@@ -18,7 +18,7 @@ const Hero = () => {
                 </span>
                 <span className="text-[10px] font-extrabold uppercase tracking-[0.15em] text-primary">Available for hire</span>
               </div>
-              <h1 className="text-5xl sm:text-6xl lg:text-[96px] font-bold leading-[0.95] tracking-tight text-charcoal dark:text-white">
+              <h1 className="text-5xl sm:text-6xl lg:text-[90px] font-bold leading-[0.95] tracking-tight text-charcoal dark:text-white">
                 Crafting <br />
                 <span className="text-primary italic">premium</span> <br />
                 solutions.
@@ -61,75 +61,75 @@ const Hero = () => {
             </div> */}
           </div>
           <div className="lg:col-span-5 w-full">
-            <div class="relative">
-              <div class="absolute -inset-4 bg-primary/5 rounded-2xl -rotate-2"></div>
+            <div className="relative">
+              <div className="absolute -inset-4 bg-primary/5 rounded-2xl -rotate-2"></div>
               <div
-                class="relative bg-white dark:bg-white/5 dark:border-white/10 border border-slate-200 rounded-sm p-8 shadow-2xl shadow-charcoal/5">
-                <div class="flex items-center justify-between mb-10">
-                  <h2 class="text-[11px] font-black uppercase tracking-[0.2em] text-slate-400">Quick Glance
+                className="relative bg-white dark:bg-white/5 dark:border-white/10 border border-slate-200 rounded-sm p-8 shadow-2xl shadow-charcoal/5">
+                <div className="flex items-center justify-between mb-10">
+                  <h2 className="text-[11px] font-black uppercase tracking-[0.2em] text-slate-400">Quick Glance
                   </h2>
-                  <span class="material-symbols-outlined text-primary text-2xl">bolt</span>
+                  <span className="material-symbols-outlined text-primary text-2xl">bolt</span>
                 </div>
-                <div class="space-y-10">
-                  <div class="flex items-start gap-6">
-                    <div class="text-4xl font-black text-charcoal dark:text-white lining-nums">03<span
-                      class="text-primary">+</span></div>
+                <div className="space-y-10">
+                  <div className="flex items-start gap-6">
+                    <div className="text-4xl font-black text-charcoal dark:text-white lining-nums">03<span
+                      className="text-primary">+</span></div>
                     <div>
-                      <p class="text-xs font-black uppercase tracking-wider text-charcoal dark:text-white">Years of
+                      <p className="text-xs font-black uppercase tracking-wider text-charcoal dark:text-white">Years of
                         Experience</p>
-                      <p class="text-xs text-slate-custom mt-1">Delivering robust web solutions across
+                      <p className="text-xs text-slate-custom mt-1">Delivering robust web solutions across
                         diverse industries.</p>
                     </div>
                   </div>
-                  <div class="flex items-start gap-6">
-                    <div class="flex flex-col gap-2">
-                      <div class="size-10 rounded bg-primary/10 flex items-center justify-center">
-                        <span class="material-symbols-outlined text-primary">layers</span>
+                  <div className="flex items-start gap-6">
+                    <div className="flex flex-col gap-2">
+                      <div className="size-10 rounded bg-primary/10 flex items-center justify-center">
+                        <span className="material-symbols-outlined text-primary">layers</span>
                       </div>
                     </div>
-                    <div class="flex-1">
-                      <p class="text-xs font-black uppercase tracking-wider text-charcoal dark:text-white mb-3">Key
+                    <div className="flex-1">
+                      <p className="text-xs font-black uppercase tracking-wider text-charcoal dark:text-white mb-3">Key
                         Tech Stack</p>
-                      <div class="flex flex-wrap gap-2">
+                      <div className="flex flex-wrap gap-2">
                         <span
-                          class="px-2 py-1 bg-primary/10 text-primary border border-primary/10 rounded text-[9px] font-bold uppercase tracking-tighter">React</span>
+                          className="px-2 py-1 bg-primary/10 text-primary border border-primary/10 rounded text-[9px] font-bold uppercase tracking-tighter">React</span>
                         <span
-                          class="px-2 py-1 bg-primary/10 text-primary border border-primary/10 rounded text-[9px] font-bold uppercase tracking-tighter">JavaScript</span>
+                          className="px-2 py-1 bg-primary/10 text-primary border border-primary/10 rounded text-[9px] font-bold uppercase tracking-tighter">JavaScript</span>
                         <span
-                          class="px-2 py-1 bg-primary/10 text-primary border border-primary/10 rounded text-[9px] font-bold uppercase tracking-tighter">Figma</span>
+                          className="px-2 py-1 bg-primary/10 text-primary border border-primary/10 rounded text-[9px] font-bold uppercase tracking-tighter">Figma</span>
                       </div>
                     </div>
                   </div>
-                  <div class="flex items-start gap-6">
-                    <div class="size-10 rounded bg-charcoal flex items-center justify-center">
-                      <span class="material-symbols-outlined text-white text-xl">location_on</span>
+                  <div className="flex items-start gap-6">
+                    <div className="size-10 rounded bg-charcoal flex items-center justify-center">
+                      <span className="material-symbols-outlined text-white text-xl">location_on</span>
                     </div>
                     <div>
-                      <p class="text-xs font-black uppercase tracking-wider text-charcoal dark:text-white">Location
+                      <p className="text-xs font-black uppercase tracking-wider text-charcoal dark:text-white">Location
                       </p>
-                      <p class="text-sm font-medium text-slate-custom mt-1 tracking-tighter">
+                      <p className="text-sm font-medium text-slate-custom mt-1 tracking-tighter">
                         Mumbai, Maharashtra, India</p>
                     </div>
                   </div>
                 </div>
-                {/* <div class="mt-12 pt-8 border-t border-slate-100 flex items-center justify-between">
-                                <div class="flex -space-x-3">
+                {/* <div className="mt-12 pt-8 border-t border-slate-100 flex items-center justify-between">
+                                <div className="flex -space-x-3">
                                     <div
-                                        class="size-10 rounded-full border-2 border-white bg-slate-200 flex items-center justify-center overflow-hidden">
-                                        <img alt="Client" class="w-full h-full object-cover grayscale"
+                                        className="size-10 rounded-full border-2 border-white bg-slate-200 flex items-center justify-center overflow-hidden">
+                                        <img alt="Client" className="w-full h-full object-cover grayscale"
                                             src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_e98jtHRObH41o0Ug1fqeurXSjz_M1iIeeqbu9p787P8jtWvbg7TheaCFvv8xwi8E--JQIkhW5kxua0DPRNY6c6WDZ57b78JCVfvJEYSFJV5atM9nIaddcfMIr5YIRAdZbCc71j9d7u6TfhwfhbeBaAY4WPqSrnqRP6YIucKXEasOJHTud4ImP-RWSpd1Tfn8-8He9ccYLtMzo1ggplkvQO3IziN2aWFoh3kLfGu4NcHbD8G2SG9qE5UWOiVddq8kBBJNmLFErTA" />
                                     </div>
                                     <div
-                                        class="size-10 rounded-full border-2 border-white bg-slate-200 flex items-center justify-center overflow-hidden">
-                                        <img alt="Client" class="w-full h-full object-cover grayscale"
+                                        className="size-10 rounded-full border-2 border-white bg-slate-200 flex items-center justify-center overflow-hidden">
+                                        <img alt="Client" className="w-full h-full object-cover grayscale"
                                             src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuN1m4mvwG0t7uQhhr8mrFKLBFKExRi1ajKmOGX5XZfHcOf58aW21aGb1zyW7-y-n9TVYmXnSKT0CTxBtNTDqXq4jPnzClmqY5s4xSZiU6Rq78onNli8UTJWTZTsfgooqVNsgBv2dyLdbLcWnalkUmwbt47JtcLMKHK9n2F_BRdhgIM6uS2iy9bTgj6JbF0SlYDRYRQU3cmxecOUK_ba7k6to2UTqjBycHUXJIbQdEMyC8zIAFBtPD_ojUhw-5p1bK7woYFUbE8qs" />
                                     </div>
                                     <div
-                                        class="size-10 rounded-full border-2 border-white bg-primary flex items-center justify-center text-[10px] font-black text-white">
+                                        className="size-10 rounded-full border-2 border-white bg-primary flex items-center justify-center text-[10px] font-black text-white">
                                         +50
                                     </div>
                                 </div>
-                                <span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Satisfied
+                                <span className="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Satisfied
                                     Clients</span>
                             </div> */}
               </div>

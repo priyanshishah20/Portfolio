@@ -10,7 +10,7 @@ const Skills = () => {
               <span
                 className="text-xs font-black uppercase tracking-[0.4em] text-primary mb-4 block">Professional
                 Capability</span>
-              <h2 className="text-4xl sm:text-5xl lg:text-7xl font-black tracking-tighter text-charcoal dark:text-white">Skill Matrix</h2>
+              <h2 className="text-4xl sm:text-5xl font-black tracking-tighter text-charcoal dark:text-white">Skill Matrix</h2>
             </div>
             <p className="text-slate-custom font-medium max-w-md leading-relaxed">
               A comprehensive overview of my technical stack, categorized by domain and mastery level to
