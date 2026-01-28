@@ -13,8 +13,7 @@ const Skills = () => {
               <h2 className="text-4xl sm:text-5xl font-black tracking-tighter text-charcoal dark:text-white">Skill Matrix</h2>
             </div>
             <p className="text-slate-custom font-medium max-w-md leading-relaxed">
-              A comprehensive overview of my technical stack, categorized by domain and mastery level to
-              ensure immediate validation of project requirements.
+              A curated set of tools and technologies I use to design, build, and ship high-quality digital products.
             </p>
           </div>
           <div className="grid lg:grid-cols-3 gap-12">

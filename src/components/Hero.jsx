@@ -9,7 +9,7 @@ const Hero = () => {
         <div className="grid lg:grid-cols-12 gap-16 items-center w-full">
           <div className="items-center lg:items-start lg:col-span-7 flex flex-col gap-10">
             <div className="items-center lg:items-start flex flex-col gap-5">
-              <div
+              {/* <div
                 className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-white border border-amber-100 shadow-sm w-fit dark:bg-white/5 dark:border-white/10">
                 <span className="relative flex h-2 w-2">
                   <span
@@ -17,7 +17,7 @@ const Hero = () => {
                   <span className="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
                 </span>
                 <span className="text-[10px] font-extrabold uppercase tracking-[0.15em] text-primary">Available for hire</span>
-              </div>
+              </div> */}
               <h1 className="text-[68px] lg:text-[90px] font-bold leading-[0.95] tracking-tight text-charcoal dark:text-white">
                 Crafting <br />
                 <span className="text-primary italic">premium</span> <br />

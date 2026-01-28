@@ -17,8 +17,7 @@ const Projects = () => {
               <h2 className="text-4xl sm:text-5xl font-black tracking-tighter text-charcoal dark:text-white">Recent Works</h2>
             </div>
             <p className="text-slate-custom font-medium max-w-md leading-relaxed">
-              A selection of recent works focusing on financial technology, healthcare AI, and high-end
-              e-commerce solutions.
+              A curated set of projects demonstrating my approach to building scalable, user-focused digital experiences
             </p>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">

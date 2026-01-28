@@ -7,7 +7,7 @@ const Footer = () => {
                 <div className="max-w-360 mx-auto flex flex-col md:flex-row justify-between items-center gap-10">
                     <div className="flex flex-col gap-3 text-center md:text-left">
                         <div className="flex items-center gap-2 justify-center md:justify-start">
-                            <div className="size-6 bg-primary rounded-sm"></div>
+                            {/* <div className="size-6 bg-primary rounded-sm"></div> */}
                             <p className="text-xs font-bold text-white uppercase tracking-[0.2em]">Priyanshi Shah | © {new Date().getFullYear()}</p>
                         </div>
                         <p className="text-[10px] font-bold text-slate-500 uppercase tracking-widest">All Rights Reserved.</p>
