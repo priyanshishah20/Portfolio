@@ -16,7 +16,7 @@ const Footer = () => {
                         <a className="text-[11px] font-black uppercase tracking-[0.2em] text-slate-400 hover:text-primary transition-colors"
                             href="https://www.linkedin.com/in/priyanshishah25" target='_blank'>LinkedIn</a>
                         <a className="text-[11px] font-black uppercase tracking-[0.2em] text-slate-400 hover:text-primary transition-colors"
-                            href="https://www.linkedin.com/in/priyanshishah25" target='_blank'>GitHub</a>
+                            href="https://github.com/priyanshishah20" target='_blank'>GitHub</a>
                         <a className="text-[11px] font-black uppercase tracking-[0.2em] text-slate-400 hover:text-primary transition-colors"
                             href="mailto:shahpriyanshi1025@gmail.com">Email</a>
                     </div>
