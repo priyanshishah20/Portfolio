@@ -30,10 +30,10 @@ const Skills = () => {
                   className="material-symbols-outlined text-sm">verified</span> React</div>
                 <div className="skill-pill-primary dark:text-primary dark:bg-primary/10 dark:border-primary/30 dark:border dark:shadow-none"><span
                   className="material-symbols-outlined text-sm">verified</span> JavaScript</div>
-                <div className="skill-pill-secondary dark:border-white/10 dark:text-[#94a3b8] dark:bg-white/5">Tailwind CSS</div>
-                <div className="skill-pill-secondary dark:border-white/10 dark:text-[#94a3b8] dark:bg-white/5">jQuery</div>
                 <div className="skill-pill-secondary dark:border-white/10 dark:text-[#94a3b8] dark:bg-white/5">HTML5</div>
                 <div className="skill-pill-secondary dark:border-white/10 dark:text-[#94a3b8] dark:bg-white/5">CSS3</div>
+                <div className="skill-pill-secondary dark:border-white/10 dark:text-[#94a3b8] dark:bg-white/5">jQuery</div>
+                <div className="skill-pill-secondary dark:border-white/10 dark:text-[#94a3b8] dark:bg-white/5">Tailwind CSS</div>
                 <div className="skill-pill-secondary dark:border-white/10 dark:text-[#94a3b8] dark:bg-white/5">Bootstrap</div>
                 <div className="skill-pill-secondary dark:border-white/10 dark:text-[#94a3b8] dark:bg-white/5">SASS</div>
                 <div className="skill-pill-secondary dark:border-white/10 dark:text-[#94a3b8] dark:bg-white/5">WordPress</div>
