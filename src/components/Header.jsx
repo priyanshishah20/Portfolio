@@ -1,18 +1,15 @@
-import React, { useCallback } from 'react'
+import React from 'react'
 import DarkModeToggle from './DarkModeToggle'
 import useScrollSpy from '../hooks/useScrollSpy'
 
 const Header = () => {
   const activeSection = useScrollSpy();
 
-  const linkClass = useCallback(
-    (id) =>
-      `text-[11px] font-bold uppercase tracking-widest transition-colors ${activeSection === id
-        ? "text-primary"
-        : "text-slate-custom hover:text-primary"
-      }`,
-    [activeSection]
-  );
+  const linkClass = (id) =>
+    `text-[11px] font-bold uppercase tracking-widest transition-colors ${activeSection === id
+      ? "text-primary"
+      : "text-slate-custom hover:text-primary"
+    }`;
 
   return (
     <>
