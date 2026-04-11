@@ -4,7 +4,7 @@ import ProjectModal from './ProjectModal'
 
 const Projects = () => {
   const [activeProject, setActiveProject] = useState(null);
-  
+
   return (
     <>
       <section className="w-full bg-slate-50 dark:bg-[#1A1A1A] py-20 border-y border-slate-200/60 dark:border-white/10" id="projects">
@@ -25,7 +25,7 @@ const Projects = () => {
               <div key={project.id}
                 className="group bg-white dark:bg-charcoal border border-slate-100 dark:border-white/10 dark:hover:border-primary/30 rounded-sm overflow-hidden hover:border-primary/20 transition-all hover:shadow-2xl hover:-translate-y-2 flex flex-col h-full">
                 <div className="relative aspect-video overflow-hidden">
-                  <img alt={project.projectName}
+                  <img alt={project.projectName} loading='lazy'
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     src={project.projectImage} />
                   <div
@@ -42,7 +42,7 @@ const Projects = () => {
                       </span>
                     ))}
                   </div>
-                    <h3 className="text-2xl font-black group-hover:text-primary dark:text-white transition-colors mb-2">{project.projectName}</h3>
+                  <h3 className="text-2xl font-black group-hover:text-primary dark:text-white transition-colors mb-2">{project.projectName}</h3>
                   <p className="text-sm text-slate-custom mb-8 line-clamp-2 leading-relaxed">{project.projectInfo}</p>
                   <div className="mt-auto">
                     <div className="grid grid-cols-2 gap-3 mb-4">
@@ -56,7 +56,7 @@ const Projects = () => {
                       </a>
                     </div>
                     <button type='button' className="flex items-center justify-center w-full py-2.5 text-[10px] font-bold uppercase tracking-widest text-slate-500 hover:text-primary transition-colors bg-slate-50 dark:bg-charcoal rounded-sm border border-transparent dark:border-white/10 hover:border-primary/20"
-                       onClick={() => setActiveProject(project)}>
+                      onClick={() => setActiveProject(project)}>
                       Details <span
                         className="material-symbols-outlined text-[14px] ml-1">arrow_forward</span>
                     </button>

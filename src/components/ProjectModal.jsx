@@ -11,7 +11,7 @@ const ProjectModal = ({ project, onClose }) => {
 
         {/* Content */}
         <div className="grid lg:grid-cols-2">
-          <img src={project.projectImage} alt={project.projectName}
+          <img src={project.projectImage} alt={project.projectName} loading='lazy'
             className="w-full h-64 lg:h-full object-cover"
           />
 

@@ -1,5 +1,5 @@
-import NetflixImage from '../assets/images/netflix.png';
-import FarmImage from '../assets/images/farm.png';
+import NetflixImage from '../assets/images/netflix.webp';
+import FarmImage from '../assets/images/farm.webp';
 
 const projects = [
     {
@@ -24,26 +24,26 @@ const projects = [
         liveUrl: 'https://taaza-farm.onrender.com',
         viewCode: 'https://github.com/priyanshishah20/Bootstrap-Projects/tree/master/organic-website',
     },
-    {
-        id: '03',
-        projectName: 'proj3',
-        projectInfo: 'Bootstrap Project',
-        domain: 'Healthcare',
-        techStack: ['Bootstrap'],
-        date: '2023',
-        liveUrl: 'Mumbai, India',
-        viewCode: 'April, 2023 — Aug, 2023',
-    },
-    {
-        id: '04',
-        projectName: 'proj4',
-        projectInfo: 'Tailwind',
-        domain: 'Telecom',
-        techStack: ['Bootstrap'],
-        date: '2022',
-        liveUrl: 'Pune, India',
-        viewCode: 'June, 2022 — April, 2023',
-    }
+    // {
+    //     id: '03',
+    //     projectName: 'proj3',
+    //     projectInfo: 'Bootstrap Project',
+    //     domain: 'Healthcare',
+    //     techStack: ['Bootstrap'],
+    //     date: '2023',
+    //     liveUrl: 'Mumbai, India',
+    //     viewCode: 'April, 2023 — Aug, 2023',
+    // },
+    // {
+    //     id: '04',
+    //     projectName: 'proj4',
+    //     projectInfo: 'Tailwind',
+    //     domain: 'Telecom',
+    //     techStack: ['Bootstrap'],
+    //     date: '2022',
+    //     liveUrl: 'Pune, India',
+    //     viewCode: 'June, 2022 — April, 2023',
+    // }
 ]
 
 export default projects;

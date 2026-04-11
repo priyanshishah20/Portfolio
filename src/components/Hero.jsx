@@ -18,11 +18,15 @@ const Hero = () => {
                 </span>
                 <span className="text-[10px] font-extrabold uppercase tracking-[0.15em] text-primary">Available for hire</span>
               </div> */}
-              <h1 className="text-[68px] lg:text-[90px] font-bold leading-[0.95] tracking-tight text-charcoal dark:text-white">
+              <h1 className="text-[68px] lg:text-[60px] font-bold leading-[1.1] tracking-tight text-charcoal dark:text-white">
+                Building <span className="text-primary ">Exceptional</span> <br />
+                Digital Experiences.
+              </h1>
+              {/* <h1 className="text-[68px] lg:text-[90px] font-bold leading-[0.95] tracking-tight text-charcoal dark:text-white">
                 Crafting <br />
                 <span className="text-primary italic">premium</span> <br />
                 solutions.
-              </h1>
+              </h1> */}
               <p className="text-sm lg:text-base text-slate-custom max-w-xs sm:max-w-sm lg:max-w-lg font-medium leading-relaxed">
                 Frontend developer and designer dedicated to building high-performance, visually
                 stunning digital products.
