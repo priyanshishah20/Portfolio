@@ -20,12 +20,27 @@ const useScrollSpy = () => {
       }
     );
 
-    sections.forEach((id) => {
-      const el = document.getElementById(id);
-      if (el) observer.observe(el);
+    const observeSections = () => {
+      sections.forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) observer.observe(el);
+      });
+    };
+
+    observeSections();
+
+    // Since sections are lazy-loaded, they might not be in the DOM initially.
+    // Use an observer to catch them when they are appended.
+    const mutationObserver = new MutationObserver(() => {
+      observeSections();
     });
 
-    return () => observer.disconnect();
+    mutationObserver.observe(document.body, { childList: true, subtree: true });
+
+    return () => {
+      observer.disconnect();
+      mutationObserver.disconnect();
+    };
   }, []);
 
   return activeSection;
